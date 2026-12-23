@@ -1,0 +1,2 @@
+- For every idea: say whether you agree or disagree, and why. For every recommendation: run a sub-agent that tries to prove it, one that tries to disprove it, and a judge that decides on facts (code, artifacts, research). Then give me your recommendation and what you would decide in my place.
+- Substantive work goes through independent, adversarial review (up to three rounds). Prove claims with tests, goldens and measurements, not opinions.

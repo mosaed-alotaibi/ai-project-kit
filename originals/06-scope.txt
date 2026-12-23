@@ -1,0 +1,1 @@
+Sometimes we have technical debts, we record that, we keep it tracked and maintained, but we should move on, because this way I see you are taking very, very long and consuming very much tokens, and I don't know when are we going to be done.
